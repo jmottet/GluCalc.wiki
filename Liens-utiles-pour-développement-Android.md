@@ -1,0 +1,1 @@
+Internal storage: http://www.tutorialspoint.com/android/android_internal_storage.htm
