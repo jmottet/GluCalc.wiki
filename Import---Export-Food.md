@@ -9,7 +9,6 @@ file:///storage/emulated/0/Android/data/ch.glucalc/files/GluCalc_Foods.csv.gluca
 mime-type: application/octet-stream
 
 Gmail: => It works!
-
 content://gmail-ls/deepquiet253@gmail.com/messages/294/attachments/0.0/BEST/false
 application/glucalc
 
