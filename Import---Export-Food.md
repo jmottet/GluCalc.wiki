@@ -15,3 +15,14 @@ application/glucalc
 Email: => It does not work!
 content://com.google.android.email.attachmentprovider/1/444/RAW
 application/glucalc
+
+`public File getTempFile(Context context, String url) {
+    File file;
+    try {
+        String fileName = Uri.parse(url).getLastPathSegment();
+        file = File.createTempFile(fileName, null, context.getCacheDir());
+    catch (IOException e) {
+        // Error while creating file
+    }
+    return file;
+}`
