@@ -16,6 +16,8 @@ Email: => It does not work!
 content://com.google.android.email.attachmentprovider/1/444/RAW
 application/glucalc
 
+https://developer.appcelerator.com/question/154335/android---how-to-open-email-attachment-with-titanium-213
+
 `public File getTempFile(Context context, String url) {
     File file;
     try {
