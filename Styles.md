@@ -1,0 +1,1 @@
+http://jgilfelt.github.io/android-actionbarstylegenerator/#name=Glucalc&compat=holo&theme=light_dark&actionbarstyle=solid&texture=0&hairline=0&neutralPressed=1&backColor=2D2D2D%2C100&secondaryColor=555555%2C100&tabColor=690%2C100&tertiaryColor=303030%2C100&accentColor=690%2C100&cabBackColor=002E3E%2C100&cabHighlightColor=690%2C100
