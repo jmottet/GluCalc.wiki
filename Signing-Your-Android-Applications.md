@@ -1,0 +1,1 @@
+http://developer.android.com/tools/publishing/app-signing.html
