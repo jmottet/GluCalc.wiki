@@ -6,3 +6,5 @@ http://stackoverflow.com/questions/24482825/changing-navigation-drawer-icon-on-a
 New menu navigation drawer (google music like):
 https://developer.android.com/tools/support-library/features.html
 http://stackoverflow.com/questions/26433306/navigation-drawer-menudrawer-android-5-lollipop-style
+
+https://github.com/03lafaye/LollipopDrawerToggle
