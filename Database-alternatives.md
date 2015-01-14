@@ -1,0 +1,1 @@
+Active Android - instead of SQLLite : http://www.activeandroid.com/
