@@ -8,3 +8,5 @@ https://developer.android.com/tools/support-library/features.html
 http://stackoverflow.com/questions/26433306/navigation-drawer-menudrawer-android-5-lollipop-style
 
 https://github.com/03lafaye/LollipopDrawerToggle
+
+Tutorial on slidenerd - YouTube : https://www.youtube.com/user/slidenerd
