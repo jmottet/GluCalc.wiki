@@ -1,0 +1,1 @@
+http://android--code.blogspot.ch/2015/08/android-gridview-border-between-items.html
