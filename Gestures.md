@@ -1,0 +1,1 @@
+http://android-er.blogspot.ch/2013/11/using-gesturedetector-to-detect-user.html
