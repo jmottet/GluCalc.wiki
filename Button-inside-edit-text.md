@@ -1,0 +1,1 @@
+http://stackoverflow.com/questions/13151366/how-to-place-button-inside-of-edit-text
